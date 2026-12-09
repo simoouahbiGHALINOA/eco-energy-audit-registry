@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Tamper-evident integrity checks for energy meter readings.">
+    <title>Energy Audit Registry</title>
+    <style>
+      :root { color-scheme: light; font-family: system-ui, sans-serif; background: #f3f7f5; color: #18332a; }
+      body { max-width: 760px; margin: 4rem auto; padding: 0 1.25rem; line-height: 1.65; }
+      main { background: white; border: 1px solid #d6e5dc; border-radius: 1rem; padding: 2rem; }
+      h1 { line-height: 1.15; color: #14583e; }
+      code { background: #edf4ef; border-radius: .25rem; padding: .1rem .3rem; }
+      a { color: #126a49; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Energy Audit Registry</h1>
+      <p>Validate cumulative electricity meter events and link the accepted records
+        into a deterministic SHA-256 chain for later integrity checks.</p>
+      <h2>Registry guarantees</h2>
+      <ul>
+        <li>Per-meter sequence continuity and non-decreasing timestamps and Wh counters.</li>
+        <li>One append-order digest chain spanning all meters.</li>
+        <li>Verification before restoring an exported event history.</li>
+      </ul>
+      <p>This Rust library does not ingest meters or persist data. Retain the event
+        history and trusted digest checkpoints in a separate durable system.</p>
+      <p><a href="architecture.md">Read the architecture notes</a> ·
+        <a href="https://github.com/simoouahbiGHALINOA/eco-energy-audit-registry">Source repository</a></p>
+    </main>
+  </body>
+</html>

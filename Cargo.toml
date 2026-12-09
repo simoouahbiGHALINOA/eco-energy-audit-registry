@@ -10,3 +10,6 @@ path = "src/lib.rs"
 [[bin]]
 name = "eco-energy-audit-registry"
 path = "src/main.rs"
+
+[dependencies]
+sha2 = "0.10.9"

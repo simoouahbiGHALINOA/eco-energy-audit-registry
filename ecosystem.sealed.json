@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-energy-audit-registry",
+  "iv": "U6qs75MnZx0E0rSu",
+  "authTag": "svHJZWpebXAinVPFqnXgyA",
+  "ciphertext": "YtqWlJL58jMrOEKbilP6s3_heoF-1CU_sWyE4aAtnBfejX6PWUeNZ_Sm74FsRo2rzT496SNI-rD-1jmGPeEYLT1TYDIrSAWhxAYb7oPw0ZxDIqQEI2QuCq3hLLQnmqOYUhVX2vhNyj8s5CUi1TAaXCTGrgdsx5EjQEsdWiLv6WZv8zuAUGiOFM7WuBfQ1HWlbAm8Jnx1PlIM1E3Fhxxq6fzZiC2vCnXj6BFwV2eJbhO2rCEljdYLHvBJIinVmw8JTVx_q_mV8EfIOHvFRKIsr9m-bHTSXA_2v-Fft-_oqQOF7tRjYRbNgyNbI6mTKzHMO78BMKS4Mckiyk_ymwLPg82PQms-XMYFmtwliCVztP6vg9zcSoB36OZIKY5CmmdEUt8w014nxRu2dLYfsO5PTe1P4a_cBGjtwCrFh-YxeaMiSuvBcPGsGNnLkcDGHieyiCYtrlpw9DDyJACFkTYW-V7ijvGo7FhktO-hi7UOZe3PcXGWfYYM2a0CAjK0TJMJgw_t1zuV9mtBLudufBZZMg0FR8BoCcES8GS9yiVj2xIblKP1DTu_q8P4Fsc3oo8hJojKsbhCfV_4C_rAWSHT27JS2Ru73NFBksNLMIiyoVpOIcASd8L_tiKJGakJ1rszunwthghdKicLcJHiayZ3OSoxgyb3v4YaGPVI6i7P-aPHzHWKhbCCzNhLaPjjjs0Is4bTiD7FrNoigC6OSn1ch9MWEs31XMVcHvZH4tsarE5E6h0lMuOQF0T13px4nCzuYQ",
+  "encryptedAt": "2026-12-11T06:50:26.008Z"
+}
